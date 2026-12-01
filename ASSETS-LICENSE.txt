@@ -1,0 +1,17 @@
+Kerikil Rally - third-party 3D models
+
+All models below are released under Creative Commons Zero (CC0 1.0, public domain):
+http://creativecommons.org/publicdomain/zero/1.0/
+No credit is required; credit is given here as thanks.
+
+1) "Ultimate Nature Pack" (June 2019) by Quaternius - https://quaternius.com
+   Source used: https://opengameart.org/content/low-poly-nature-pack-1 (ultimate_nature_pack_by_quaternius_1.zip)
+   Used: PineTree_1-5, CommonTree_1-5, BirchTree_1/3, PalmTree_1/3, CommonTree_Dead_3/5, Cactus_1/2/4,
+         Bush_1/2, BushBerries_1, Rock_1-7, Rock_Moss_4, Grass, Grass_2, Grass_Short, Plant_1/3, Flowers, WoodLog, TreeStump.
+   Changes: reduced detail (fewer triangles), recoloured per region, snow added in code.
+
+2) "Car Kit" (3.1) by Kenney - https://kenney.nl/assets/car-kit
+   Used: hatchback-sports, sedan-sports, suv (bodies and wheels).
+   Changes: colours baked from the kit texture, repainted, rally parts added in code.
+
+The original licence files are kept in /workspace/rally-1201/assets-src/ (nature: qn/.../License.txt, car: car/License.txt).
